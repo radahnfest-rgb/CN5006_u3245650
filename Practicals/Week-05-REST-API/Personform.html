@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Person</title>
+</head>
+<body>
+
+    <h2>Add New Person</h2>
+
+    <form action="insertOne" method="POST">
+
+        Name:
+        <input type="text" name="name" required>
+        <br><br>
+
+        Age:
+        <input type="number" name="age" required>
+        <br><br>
+
+        Gender:
+        <select name="gender" required><option value="">Select gender</option><option>Female</option><option>Male</option><option>Other</option></select>
+        <br><br>
+
+        Salary:
+        <input type="number" name="salary" required>
+        <br><br>
+
+        <input type="submit" value="Save Person">
+
+    </form>
+
+</body>
+</html>

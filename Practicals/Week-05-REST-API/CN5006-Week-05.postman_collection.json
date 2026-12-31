@@ -1,0 +1,171 @@
+{
+  "info": {
+    "name": "CN5006 Week 5 REST API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:5000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Hello World",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/"
+      }
+    },
+    {
+      "name": "About",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/about"
+      }
+    },
+    {
+      "name": "User and book parameters",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/users/334/books/143"
+      }
+    },
+    {
+      "name": "List students",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/GetStudents"
+      }
+    },
+    {
+      "name": "Get student 1",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/GetStudent/1"
+      }
+    },
+    {
+      "name": "Missing student",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/GetStudent/4"
+      }
+    },
+    {
+      "name": "Student form",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/studentinfo"
+      }
+    },
+    {
+      "name": "Submit student form",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/submit-data",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"firstName\": \"Ramesh\",\n  \"lastName\": \"Bahadur BUDHA\",\n  \"email\": \"u3245650@uel.ac.uk\",\n  \"myAge\": 22,\n  \"gender\": \"male\",\n  \"Qual\": [\n    \"A-level\",\n    \"B.Sc\"\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Person form",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/Showform"
+      }
+    },
+    {
+      "name": "Insert one employee",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/insertOne",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Alex Reed\",\n  \"age\": 32,\n  \"gender\": \"Female\",\n  \"salary\": 4500,\n  \"city\": \"Lab Sample\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "List employees",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/persons"
+      }
+    },
+    {
+      "name": "Insert multiple employees",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/insertMany",
+        "body": {
+          "mode": "raw",
+          "raw": "[\n  {\n    \"name\": \"Asha Rai\",\n    \"age\": 34,\n    \"gender\": \"Female\",\n    \"salary\": 4400,\n    \"city\": \"Lab Sample\"\n  },\n  {\n    \"name\": \"Sam Lewis\",\n    \"age\": 29,\n    \"gender\": \"Male\",\n    \"salary\": 4100,\n    \"city\": \"Lab Sample\"\n  }\n]",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "List female employees aged 30 or above",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/findFemalesOver30"
+      }
+    },
+    {
+      "name": "Count employees",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/countDocuments"
+      }
+    },
+    {
+      "name": "Update sample employees",
+      "request": {
+        "method": "PUT",
+        "url": "{{baseUrl}}/updateManyPersons",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"filter\": {\n    \"city\": \"Lab Sample\"\n  },\n  \"update\": {\n    \"salary\": 5100\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Delete sample employees",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/deleteManyPersons",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"filter\": {\n    \"city\": \"Lab Sample\"\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

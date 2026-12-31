@@ -1,0 +1,38 @@
+{
+  "name": "cn5006-practicals-u3245650",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node start.js",
+    "week1:calculator": "node Week-01-JavaScript/Calculator.js",
+    "week1": "node Week-01-JavaScript/index.js",
+    "week2": "node Week-02-MongoDB/index.js",
+    "week2:shell": "mongosh --norc mongodb://127.0.0.1:27017/PeopleDB --quiet --file Week-02-MongoDB/queries.mongosh.js",
+    "week3": "node Week-03-Node-Modules/index.js",
+    "week3:os": "node Week-03-Node-Modules/Exercise4.js",
+    "week3:portfolio": "node Week-03-Node-Modules/PortfolioTask.js",
+    "week4": "node Week-04-Mongoose/index.js",
+    "week5": "node Week-05-REST-API/index.js",
+    "week9:api": "node Week-09-Employee-Management/backend/Server.js",
+    "week10:api": "node Week-10-Online-Library/backend/Server.js",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.6",
+    "csv-parse": "^6.1.0",
+    "express": "^5.2.1",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.21.0",
+    "prompt-sync": "^4.2.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-router-dom": "^7.12.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
+
+
